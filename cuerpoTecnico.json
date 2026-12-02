@@ -18,5 +18,12 @@
     "delegado": [
       "Pedro Soria Pardo"
     ]
-  }
+  },
+  "Palau Plegamans": {
+  "entrenador": ["Xavier Ventura Tantiñà"],
+  "delegado": ["Jaume Ramoneda Cañameras"],
+  "segundoEntrenador": [],
+  "preparadorFisico": [],
+  "fisio": []
+}
 }
