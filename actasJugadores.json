@@ -79,5 +79,33 @@
   { "dorsal": 8, "nombre": "Xavier Jiménez Fernández", "foto": "Xavier Jiménez Fernández.jpg" },
   { "dorsal": null, "nombre": "Xavier Rodríguez García", "foto": "Xavier Rodríguez García.jpg" },
   { "dorsal": null, "nombre": "Lorgio Cespedes Rojas", "foto": null }
-]
+],
+"Palau Plegamans": [
+  {"dorsal": 10, "nombre": "Abel Dominguez Hinojosa", "foto": "Abel Dominguez Hinojosa.jpg"},
+  {"dorsal": 30, "nombre": "Antonio Romero Cabra", "foto": "Antonio Romero Cabra.jpg"},
+  {"dorsal": 3, "nombre": "David Pujol Lozano", "foto": "David Pujol Lozano.jpg"},
+  {"dorsal": 27, "nombre": "Diego Carrillo Pendas", "foto": "Diego Carrillo Pendas.jpg"},
+  {"dorsal": 1, "nombre": "Edgar Cruz García", "foto": "Edgar Cruz García.jpg"},
+  {"dorsal": 7, "nombre": "Eduardo Fernández Barrio", "foto": "Eduardo Fernández Barrio.png"},
+  {"dorsal": 12, "nombre": "Fermin Campo Sanz", "foto": "Fermin Campo Sanz.png"},
+  {"dorsal": 6, "nombre": "Francesc Just Pérez", "foto": "Francesc Just Pérez.jpg"},
+  {"dorsal": 22, "nombre": "Francisco Monreal Miro", "foto": "Francisco Monreal Miro.jpg"},
+  {"dorsal": 24, "nombre": "Guillermo Gaona Ayala", "foto": "Guillermo Gaona Ayala.jpg"},
+  {"dorsal": 2, "nombre": "Isaac Julve Estelle", "foto": "Isaac Julve Estelle.jpg"},
+  {"dorsal": 19, "nombre": "Ismael Caño Zafra", "foto": "Ismael Caño Zafra.jpg"},
+  {"dorsal": 17, "nombre": "Javier Duque Sánchez", "foto": "Javier Duque Sánchez.jpg"},
+  {"dorsal": 25, "nombre": "Jordi Creus Fernández", "foto": "Jordi Creus Fernández.jpg"},
+  {"dorsal": 5, "nombre": "Jordi Duque Sánchez", "foto": "Jordi Duque Sánchez.jpg"},
+  {"dorsal": 28, "nombre": "Jordi Farras Falcon", "foto": "Jordi Farras Falcon.jpg"},
+  {"dorsal": 9, "nombre": "Jordi Farre Plantada", "foto": "Jordi Farre Plantada.jpg"},
+  {"dorsal": 4, "nombre": "Juan Calderón Navarro", "foto": "Juan Calderón Navarro.jpg"},
+  {"dorsal": 18, "nombre": "Manuel Rubio Reinero", "foto": "Manuel Rubio Reinero.jpg"},
+  {"dorsal": 15, "nombre": "Marc Bonas Sola", "foto": "Marc Bonas Sola.jpg"},
+  {"dorsal": 29, "nombre": "Marc Enric Pérez Pérez", "foto": "Marc Enric Pérez Pérez.jpg"},
+  {"dorsal": 21, "nombre": "Oscar Flores Pauli", "foto": "Oscar Flores Pauli.jpg"},
+  {"dorsal": 8, "nombre": "Oriol Montasell Montllo", "foto": "Oriol Montasell Montllo.jpg"},
+  {"dorsal": 14, "nombre": "Pedro Ballbe Cruells", "foto": "Pedro Ballbe Cruells.jpg"},
+  {"dorsal": 16, "nombre": "Rubén Escobar paterna", "foto": "Rubén Escobar paterna.jpg"},
+  {"dorsal": 11, "nombre": "Sergi García Vico", "foto": "Sergi García Vico.png"}
+]  
 }
