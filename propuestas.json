@@ -1818,5 +1818,159 @@
         "fecha": "2026-11-22"
       }
     ]
+  },
+  "11": {
+    "0": [
+      {
+        "equipo": "E.F.B Palau Solitá i Plegamans",
+        "jugador": "EDU",
+        "goles": 2,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "E.F.B Palau Solitá i Plegamans",
+        "jugador": "DIEGO",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      }
+    ],
+    "1": [
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "TEINO",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-30"
+      },
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "POVE",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-30"
+      },
+      {
+        "equipo": "U.E. Canovelles",
+        "jugador": "ANICETO",
+        "goles": 2,
+        "estado": "aprobado",
+        "fecha": "2026-11-30"
+      },
+      {
+        "equipo": "U.E. Castellar",
+        "jugador": "Carlos Anselmo",
+        "goles": 2,
+        "estado": "aprobado",
+        "fecha": "2026-12-01"
+      },
+      {
+        "equipo": "U.E. Castellar",
+        "jugador": "Jose Cabrera",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-12-01"
+      },
+      {
+        "equipo": "U.E. Castellar",
+        "jugador": "Jaime Perales",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-12-01"
+      }
+    ],
+    "3": [
+      {
+        "equipo": "A.V. L'Ametlla del Vallés",
+        "jugador": "Txap",
+        "goles": 2,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "A.V. L'Ametlla del Vallés",
+        "jugador": "Kaña",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "Penya Decano",
+        "jugador": "Denis",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "Penya Decano",
+        "jugador": "Chus",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "Penya Decano",
+        "jugador": "Diego J.",
+        "goles": 2,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      }
+    ],
+    "4": [
+      {
+        "equipo": "A.V. Ripollet",
+        "jugador": "Vlad",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "A.V. Ripollet",
+        "jugador": "Sergio",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "A.V. Ripollet",
+        "jugador": "David Arjona",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      }
+    ],
+    "5": [
+      {
+        "equipo": "U.E. Sabadellenca",
+        "jugador": "Iván Diaz",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "U.E. Sabadellenca",
+        "jugador": "Xavi Molas",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      }
+    ],
+    "6": [
+      {
+        "equipo": "C.E. Bigues i Riells",
+        "jugador": "Fran",
+        "goles": 1,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      },
+      {
+        "equipo": "C.F. Cerdanyola",
+        "jugador": "Pepelu",
+        "goles": 2,
+        "estado": "aprobado",
+        "fecha": "2026-11-29"
+      }
+    ]
   }
 }
