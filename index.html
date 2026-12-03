@@ -2496,13 +2496,14 @@ html += '<div class="equipo-card" onclick="mostrarFichaEquipo(\'' + nombreEscapa
 }
 
 function getCarpetasFotos(nombreCompleto) {
-  var mapa = {
-    'C.F. Cerdanyola': 'CF-Cerdanyola',
-    'C.F. Can Parellada': 'CF-Can-Parellada',
-    'A.V. Ripollet': 'AV-Ripollet',
-    'C.E. Bigues i Riells': 'CE-Bigues'
-  };
-  return mapa[nombreCompleto] || null;
+    var mapa = {
+        'C.F. Cerdanyola': 'CF-Cerdanyola',
+        'C.F. Can Parellada': 'CF-Can-Parellada',
+        'A.V. Ripollet': 'AV-Ripollet',
+        'C.E. Bigues i Riells': 'CE-Bigues',
+        'E.F.B Palau Solitá i Plegamans': 'P-Plegamans'
+    };
+    return mapa[nombreCompleto] || null;
 }
 
 function cargarPlantillaEquipo(nombreCompleto, callback) {
