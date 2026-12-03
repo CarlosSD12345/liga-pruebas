@@ -137,5 +137,25 @@
   {"dorsal": 26, "nombre": "Sergio Lara González", "foto": "Sergio Lara González.jpg"},
   {"dorsal": 6, "nombre": "Xavi Herrero Garzón", "foto": "Xavi Herrero Garzón.jpg"},
   {"dorsal": 7, "nombre": "Xavier Salvans Castillo", "foto": "Xavier Salvans Castillo.jpg"}
+],
+  "U.E. Canovelles": [
+  {"dorsal": 9, "nombre": "Anastasio José Vergara Ochoa", "foto": "Anastasio José Vergara Ochoa.jpg"},
+  {"dorsal": 8, "nombre": "Ángel Pavel Braseni Pirvan", "foto": "Ángel Pavel Braseni Pirvan.jpg"},
+  {"dorsal": 10, "nombre": "Aniceto Zorzano Sánchez", "foto": "Aniceto Zorzano Sánchez.jpg"},
+  {"dorsal": 5, "nombre": "Antonio Forero Piulestan", "foto": "Antonio Forero Piulestan.jpg"},
+  {"dorsal": 22, "nombre": "Artur Gómez Catot", "foto": "Artur Gómez Catot.jpg"},
+  {"dorsal": 24, "nombre": "Brihim El Bahja", "foto": "Brihim El Bahja.jpg"},
+  {"dorsal": 21, "nombre": "Cristian Domínguez González", "foto": "Cristian Domínguez González.jpg"},
+  {"dorsal": 1, "nombre": "Daniel Bestilleiro Cuadro", "foto": "Daniel Bestilleiro Cuadro.jpg"},
+  {"dorsal": null, "nombre": "Daniel Poch Raposo", "foto": "Daniel Poch Raposo.jpg"},
+  {"dorsal": 7, "nombre": "Daniel Poveda Romero", "foto": "Daniel Poveda Romero.jpg"},
+  {"dorsal": 18, "nombre": "Dosindo Díaz Galindo", "foto": "Dosindo Díaz Galindo.jpg"},
+  {"dorsal": 16, "nombre": "Iván José Mouat Conde", "foto": "Iván José Mouat Conde.jpg"},
+  {"dorsal": 4, "nombre": "Jordi Matas Vila", "foto": "Jordi Matas Vila.jpg"},
+  {"dorsal": 2, "nombre": "Manuel Rodríguez Gallardo", "foto": "Manuel Rodríguez Gallardo.jpg"},
+  {"dorsal": 13, "nombre": "Marc Mena Méndez", "foto": "Marc Mena Méndez.jpg"},
+  {"dorsal": 12, "nombre": "Miguel Antonio Martínez Gea", "foto": "Miguel Antonio Martínez Gea.jpg"},
+  {"dorsal": null, "nombre": "Óscar Roquet Martínez", "foto": "Óscar Roquet Martínez.jpg"},
+  {"dorsal": 26, "nombre": "Teodoro Romero Jiménez", "foto": "Teodoro Romero Jiménez.jpg"}
 ]
 }
