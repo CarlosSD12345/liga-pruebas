@@ -1929,7 +1929,6 @@ if (equipo === 'C.F. Cerdanyola') carpeta = 'CF-Cerdanyola';
 else if (equipo === 'C.F. Can Parellada') carpeta = 'CF-Can-Parellada';
 else if (equipo === 'A.V. Ripollet') carpeta = 'AV-Ripollet';
 else if (equipo === 'C.E. Bigues i Riells') carpeta = 'CE-Bigues';
-else if (equipo === 'E.F.B Palau Solitá i Plegamans') carpeta = 'EFB-Palau-Solita-i-Plegamans';
 else return null;
 var base = 'https://raw.githubusercontent.com/CarlosSD12345/liga-pruebas/main/fotos-jugadores/' + carpeta + '/';
 return { jpg: base + encodeURIComponent(nombre) + '.jpg', png: base + encodeURIComponent(nombre) + '.png' };
@@ -2394,7 +2393,7 @@ html += '<button class="btn-print" onclick="window.print()">🖨️ Imprimir / G
 html += '<button class="btn-close" onclick="window.close()">✕ Cerrar</button>';
 html += '</div>';
 html += '<div style="background-color:#1a5f2a; padding:12px; border-radius:8px; display:flex; align-items:center; justify-content:center; margin-bottom:12px; margin-top:5px;">';
-html += '<img src="https://raw.githubusercontent.com/CarlosSD12345/liga-veteranos-valles/main/escudos/logo_liga.png" alt="Logo Liga" style="height:75px; background:#1a5f2a;">';
+html += '<img src="https://raw.githubusercontent.com/CarlosSD12345/liga-pruebas/main/escudos/logo_liga.png" alt="Logo Liga" style="height:75px; background:#1a5f2a;">';
 html += '</div>';
 html += '<h2 style="text-align:center; border:none;">ACTA DEL PARTIDO</h2>';
 html += '<div class="info-partido">';
@@ -2408,7 +2407,7 @@ html += '</div>';
 html += '<div class="dos-columnas">';
 html += '<div>';
 var imgLocal = getImgEquipo(partido.local);
-html += '<h3 style="color:#1a5f2a; display:flex; align-items:center; justify-content:center; gap:10px; text-align:center;"><img src="https://carlossd12345.github.io/liga-veteranos-valles/escudos/' + imgLocal + '" style="width:32px; height:32px; object-fit:contain; background:#fff; border-radius:50%; padding:2px; box-shadow:0 1px 3px rgba(0,0,0,0.2);"> ' + partido.local.toUpperCase() + '</h3>';
+html += '<h3 style="color:#1a5f2a; display:flex; align-items:center; justify-content:center; gap:10px; text-align:center;"><img src="https://carlossd12345.github.io/liga-pruebas/escudos/' + imgLocal + '" style="width:32px; height:32px; object-fit:contain; background:#fff; border-radius:50%; padding:2px; box-shadow:0 1px 3px rgba(0,0,0,0.2);"> ' + partido.local.toUpperCase() + '</h3>';
 html += '<h4 style="color:#1a5f2a; border-bottom:2px solid #1a5f2a; padding-bottom:5px;">TITULARES</h4>';
 html += '<table>' + theadJugadores + '<tbody>' + renderTablaJugadores(titularesLocal) + '</tbody></table>';
 html += '<h4 style="color:#1a5f2a; border-bottom:2px solid #1a5f2a; padding-bottom:5px; margin-top:20px;">SUPLENTES</h4>';
@@ -2417,7 +2416,7 @@ html += renderCuerpoTecnico(ctLocal);
 html += '</div>';
 html += '<div>';
 var imgVisitante = getImgEquipo(partido.visitante);
-html += '<h3 style="color:#c0392b; display:flex; align-items:center; justify-content:center; gap:10px; text-align:center;"><img src="https://carlossd12345.github.io/liga-veteranos-valles/escudos/' + imgVisitante + '" style="width:32px; height:32px; object-fit:contain; background:#fff; border-radius:50%; padding:2px; box-shadow:0 1px 3px rgba(0,0,0,0.2);"> ' + partido.visitante.toUpperCase() + '</h3>';
+html += '<h3 style="color:#c0392b; display:flex; align-items:center; justify-content:center; gap:10px; text-align:center;"><img src="https://carlossd12345.github.io/liga-pruebas/escudos/' + imgVisitante + '" style="width:32px; height:32px; object-fit:contain; background:#fff; border-radius:50%; padding:2px; box-shadow:0 1px 3px rgba(0,0,0,0.2);"> ' + partido.visitante.toUpperCase() + '</h3>';
 html += '<h4 style="color:#1a5f2a; border-bottom:2px solid #1a5f2a; padding-bottom:5px;">TITULARES</h4>';
 html += '<table>' + theadJugadores + '<tbody>' + renderTablaJugadores(titularesVisitante) + '</tbody></table>';
 html += '<h4 style="color:#1a5f2a; border-bottom:2px solid #1a5f2a; padding-bottom:5px; margin-top:20px;">SUPLENTES</h4>';
@@ -2501,7 +2500,6 @@ function getCarpetasFotos(nombreCompleto) {
     'C.F. Can Parellada': 'CF-Can-Parellada',
     'A.V. Ripollet': 'AV-Ripollet',
     'C.E. Bigues i Riells': 'CE-Bigues'
-    'E.F.B Palau Solitá i Plegamans': 'EFB-Palau-Solita-i-Plegamans'
   };
   return mapa[nombreCompleto] || null;
 }
