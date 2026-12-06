@@ -1705,7 +1705,11 @@ var formaHtml = ''; for (var j = 0; j < 3; j++) { var letra = eq.forma[j] || '-'
 html += '<tr><td>' + (i+1) + '</td><td class="team"><div class="team-info"><img src="escudos/' + eq.img + '" class="team-logo" alt="' + eq.nombre + '">' + eq.nombre + '</div></td><td>' + eq.pj + '</td><td class="pts">' + eq.pts + '</td><td>' + eq.g + '</td><td>' + eq.e + '</td><td>' + eq.p + '</td><td>' + eq.gf + '</td><td>' + eq.gc + '</td><td>' + (eq.dif > 0 ? '+' + eq.dif : eq.dif) + '</td><td class="col-forma">' + formaHtml + '</td></tr>';
 });
 document.getElementById('tabla').innerHTML = html;
-var leyendaHtml = '<div style="margin-top:15px; padding:12px 15px; background-color:#11291e; border:1px solid #1f4733; border-radius:10px; font-size:0.85rem;">';
+// Eliminar leyenda previa si existe (para evitar duplicados)
+var leyendaAnterior = document.getElementById('leyenda-clasificacion');
+if (leyendaAnterior) leyendaAnterior.remove();
+
+var leyendaHtml = '<div id="leyenda-clasificacion" style="margin-top:15px; padding:12px 15px; background-color:#11291e; border:1px solid #1f4733; border-radius:10px; font-size:0.85rem;">';
 leyendaHtml += '<p style="margin:0 0 10px 0; color:#2ecc71; font-weight:bold; text-align:center;">📖 ¿Qué significa la columna "3 ÚLTIMOS"?</p>';
 leyendaHtml += '<div style="display:flex; flex-wrap:wrap; gap:12px 18px; justify-content:center; align-items:center;">';
 leyendaHtml += '<span style="display:flex; align-items:center; gap:6px;"><span style="display:inline-block; width:22px; height:22px; line-height:22px; border-radius:4px; text-align:center; font-size:0.75rem; font-weight:bold; color:white; background-color:#27ae60;">G</span> Ganado</span>';
