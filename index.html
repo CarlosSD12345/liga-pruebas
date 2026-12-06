@@ -23,10 +23,6 @@ header { display: flex; justify-content: center; margin-bottom: 20px; }
 .section { display: none; }
 .section.active { display: block; }
 table { width: 100%; border-collapse: collapse; background-color: #11291e; border-radius: 12px; overflow: hidden; }
-.tabla-scroll-container { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 12px; border: 1px solid #1f4733; }
-.tabla-scroll-container table { min-width: 700px; }
-.tabla-clasificacion-container { background-color: #11291e; border-radius: 12px; overflow: hidden; border: 1px solid #1f4733; }
-.tabla-clasificacion-container table { border-radius: 0; }
 th { background-color: #173827; padding: 12px; text-align: center; }
 td { padding: 12px; border-bottom: 1px solid #1f4733; text-align: center; }
 .team { text-align: left; padding-left: 15px; }
@@ -245,7 +241,7 @@ header { justify-content: center; }
 </div>
 <div id="clasificacion-real" class="section"><table><thead><tr><th>#</th><th class="team">Equipo</th><th>PJ</th><th>PG</th><th>PE</th><th>PP</th><th>Pts Dep.</th><th>🟡</th><th>🔴</th><th>Pts Ajustados</th></tr></thead><tbody id="tabla-cr"></tbody></table></div>
 <div id="clasificacion" class="section">
-<div class="tabla-scroll-container">
+<div class="tabla-clasificacion-container">
 <table><thead><tr><th>#</th><th class="team">Equipo</th><th>PJ</th><th>PTS</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DIF</th><th>3 ÚLTIMOS</th></tr></thead><tbody id="tabla"></tbody></table>
 </div>
 </div>
@@ -1717,10 +1713,7 @@ document.getElementById('tabla').innerHTML = html;
 var leyendaAnterior = document.getElementById('leyenda-clasificacion');
 if (leyendaAnterior) leyendaAnterior.remove();
 
-// Añadir leyenda dentro del contenedor de la tabla
-var contenedor = document.querySelector('.tabla-clasificacion-container');
-if (contenedor) {
-var leyendaHtml = '<div id="leyenda-clasificacion" style="padding:12px 15px; background-color:#11291e; border-top:1px solid #1f4733; font-size:0.85rem;">';
+var leyendaHtml = '<div id="leyenda-clasificacion" style="margin-top:15px; padding:12px 15px; background-color:#11291e; border:1px solid #1f4733; border-radius:12px; font-size:0.85rem; width:100%; box-sizing:border-box;">';
 leyendaHtml += '<p style="margin:0 0 10px 0; color:#2ecc71; font-weight:bold; text-align:center;">📖 ¿Qué significa la columna "3 ÚLTIMOS"?</p>';
 leyendaHtml += '<div style="display:flex; flex-wrap:wrap; gap:12px 18px; justify-content:center; align-items:center;">';
 leyendaHtml += '<span style="display:flex; align-items:center; gap:6px;"><span style="display:inline-block; width:22px; height:22px; line-height:22px; border-radius:4px; text-align:center; font-size:0.75rem; font-weight:bold; color:white; background-color:#27ae60;">G</span> Ganado</span>';
@@ -1732,8 +1725,7 @@ leyendaHtml += '<span style="display:flex; align-items:center; gap:6px;"><span s
 leyendaHtml += '</div>';
 leyendaHtml += '<p style="margin:10px 0 0 0; color:#a3b8af; font-size:0.75rem; text-align:center;">Los 3 cuadritos muestran el resultado de los últimos 3 partidos (de izquierda a derecha: más antiguo → más reciente)</p>';
 leyendaHtml += '</div>';
-contenedor.insertAdjacentHTML('beforeend', leyendaHtml);
-}
+document.getElementById('clasificacion').insertAdjacentHTML('beforeend', leyendaHtml);
 }
 function renderizarClasificacionReal() {
 var tbody = document.getElementById('tabla-cr');
