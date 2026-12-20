@@ -262,6 +262,34 @@
 { "dorsal": null, "nombre": "Ivan Rubiela Lopez", "foto": null },
 { "dorsal": null, "nombre": "Fco Jose Sanz Murillo", "foto": null },
 { "dorsal": null, "nombre": "Tiago Mattos Paulino", "foto": null }
+],
+"V.C.F. Ripollet": [
+{ "dorsal": 29, "nombre": "Alberto Domínguez Vaqueras", "foto": "Alberto Domínguez Vaqueras.jpg" },
+{ "dorsal": 10, "nombre": "Daniel Banach Yeste", "foto": "Daniel Banach Yeste.jpg" },
+{ "dorsal": 13, "nombre": "David López Martínez", "foto": "David López Martínez.jpg" },
+{ "dorsal": 6, "nombre": "Eduardo Lacasa Pastor", "foto": "Eduardo Lacasa Pastor.jpg" },
+{ "dorsal": 25, "nombre": "Ferreol Francisco Anido Vilaboa", "foto": "Ferreol Francisco Anido Vilaboa.jpg" },
+{ "dorsal": 4, "nombre": "Francisco Pulido Sabate", "foto": "Francisco Pulido Sabate.jpg" },
+{ "dorsal": 50, "nombre": "Isaac Villagrasa Rus", "foto": "Isaac Villagrasa Rus.jpg" },
+{ "dorsal": 2, "nombre": "Jabes Eliu Huacacolqui Quevedo", "foto": "Jabes Eliu Huacacolqui Quevedo.jpg" },
+{ "dorsal": 9, "nombre": "Jesús Ruiz Fernández", "foto": "Jesús Ruiz Fernández.jpg" },
+{ "dorsal": 15, "nombre": "Jordi Anguera Alonso", "foto": "Jordi Anguera Alonso.jpg" },
+{ "dorsal": 3, "nombre": "José Luis Martín Rubio", "foto": "José Luis Martín Rubio.jpg" },
+{ "dorsal": 8, "nombre": "José Tomás Jiménez Franco", "foto": "José Tomás Jiménez Franco.jpg" },
+{ "dorsal": 17, "nombre": "Juan Enrique Cantero Lara", "foto": "Juan Enrique Cantero Lara.jpg" },
+{ "dorsal": 22, "nombre": "Juan José Flores Sánchez", "foto": "Juan José Flores Sánchez.jpg" },
+{ "dorsal": 18, "nombre": "Juan José Gómez Hernández", "foto": null },
+{ "dorsal": null, "nombre": "Juan Manuel Romero Cortes", "foto": "Juan Manuel Romero Cortes.jpg" },
+{ "dorsal": 16, "nombre": "Manuel Enrique Heredia Angel", "foto": "Manuel Enrique Heredia Angel.jpg" },
+{ "dorsal": 21, "nombre": "Marc Antonio Cienfuegos Hurtado", "foto": "Marc Antonio Cienfuegos Hurtado.jpg" },
+{ "dorsal": 20, "nombre": "Michele Di Nunzio", "foto": "Michele Di Nunzio.jpg" },
+{ "dorsal": 11, "nombre": "Miguel Rodríguez Pérez", "foto": "Miguel Rodríguez Pérez.jpg" },
+{ "dorsal": 5, "nombre": "Octavi Rosalen Murtra", "foto": "Octavi Rosalen Murtra.jpg" },
+{ "dorsal": 14, "nombre": "Oscar Ismael Carranza Suárez", "foto": "Oscar Ismael Carranza Suárez.jpg" },
+{ "dorsal": 1, "nombre": "Oscar Jiménez Rivera", "foto": "Oscar Jiménez Rivera.jpg" },
+{ "dorsal": 23, "nombre": "Ricardo Mora Terrones", "foto": "Ricardo Mora Terrones.jpg" },
+{ "dorsal": 7, "nombre": "Samuel García Cabrera", "foto": "Samuel García Cabrera.jpg" },
+{ "dorsal": 12, "nombre": "Sergio Sánchez Blanco", "foto": "Sergio Sánchez Blanco.jpg" }
 ]
   
 }
